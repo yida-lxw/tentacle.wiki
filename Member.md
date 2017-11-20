@@ -20,7 +20,6 @@
    <tr> 
         <td> jbwang</td> 
         <td> 469799409@qq.com</td> 
-        <td> 天真</td>
     </tr>
   <tr> 
         <td> zxl</td> 
@@ -37,8 +36,9 @@
         <td> 先平</td>  
     </tr>
 <tr> 
-        <td> 李晓雷（极光）</td> 
+        <td> 李晓雷</td> 
         <td> 472647659@qq.com</td> 
+        <td> 极光</td>
     </tr>
 <tr> 
         <td>fhfengzhiyong</td> 
