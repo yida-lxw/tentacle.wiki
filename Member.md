@@ -57,7 +57,7 @@
         <td>444368875@qq.com</td> 
     </tr>
 <tr> 
-        <td>cyj—德芙</td> 
+        <td>陈运江（德芙）</td> 
         <td>study_yz@163.com</td> 
     </tr>
 <tr> 
