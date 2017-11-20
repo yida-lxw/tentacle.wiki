@@ -14,8 +14,9 @@
         <td> 3415474@qq.com</td> 
     </tr> 
     <tr> 
-        <td> Cassius（小卡）</td> 
+        <td> Cassius</td> 
         <td> 956621045@qq.com</td> 
+        <td> 小卡</td> 
     </tr>
    <tr> 
         <td> jbwang</td> 
