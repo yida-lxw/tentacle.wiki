@@ -2,7 +2,8 @@
 <table> 
     <tr> 
         <td> <strong>姓名</strong>  </td> 
-        <td> <strong>邮箱</strong>  </td> 
+        <td> <strong>邮箱</strong>  </td>
+        <td> <strong>微信名称</strong>  </td>  
     </tr> 
     <tr> 
         <td> 兰小伟</td> 
